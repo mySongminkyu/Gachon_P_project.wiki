@@ -45,18 +45,8 @@ cd your-repository-name`
 문장 교정 모델: pko-t5-small-corrector 디렉토리
 이 파일들을 다운로드하여 아래와 같이 프로젝트 내 models 디렉토리에 위치시킵니다.
 
-`
-├── models/
-│   ├── sign_model/
-│   │   └── CNN_LSTM_Attention.pth  <-- 단어 인식 모델
-│   └── text_corrector/
-│       ├── config.json             <-- 문장 설계 모델
-│       ├── pytorch_model.bin
-│       └── ... (기타 T5 모델 파일)
-├── src/
-│   └── ... (소스 코드)
-└── main.py
-`
+<img width="451" alt="image" src="https://github.com/user-attachments/assets/3b425630-c5bf-4158-8d85-e68586f45838" />
+
 
 ## 4. API 및 사용법 (API & Usage)
 가. 수어 번역 실행 (Inference)
