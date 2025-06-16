@@ -1,5 +1,6 @@
-AI 기반 수어 번역 시스템 (AI-based Sign Language Translation System)
-1. 프로젝트 개요 (Project Overview)
+# AI 기반 수어 번역 시스템 (AI-based Sign Language Translation System)
+
+## 1. 프로젝트 개요 (Project Overview)
 본 프로젝트는 컴퓨터 비전과 자연어 처리 기술을 활용하여 사용자의 수어 동작을 실시간으로 인식하고, 이를 자연스러운 한국어 문장으로 번역하는 시스템입니다. 사용자가 웹캠 앞에서 수어 동작을 하면, 시스템은 이를 단어 단위로 인식하고, 인식된 단어들을 문법적으로 올바르고 자연스러운 문장으로 교정하여 최종 결과물을 제공합니다.
 
 이 시스템은 크게 두 가지 핵심 모듈로 구성됩니다.
@@ -12,8 +13,11 @@ Part 2: 수어 문장 교정 및 생성 (Sign Language Sentence Correction & Gen
 
 수어 단어 인식 모델로부터 생성된 단어 시퀀스(예: "나", "내일", "학교", "가다")는 한국어의 일상적인 문법과 다를 수 있습니다.
 이 단어 시퀀스를 Ko-T5 모델 기반의 문장 교정 모델에 입력하여, "저는 내일 학교에 갑니다."와 같이 자연스러운 한국어 문장으로 변환합니다.
-2. 시스템 아키텍처 (System Architecture)
+
+
+## 2. 시스템 아키텍처 (System Architecture)
 [웹캠 입력] -> [MediaPipe 키포인트 추출] -> [수어 단어 인식 모델 (CNN+BiLSTM+Attn)] -> [단어 시퀀스] -> [문장 교정 모델 (T5)] -> [최종 자연어 문장]
+
 3. 설치 및 환경 설정 (Installation & Setup)
 가. 사전 요구사항 (Prerequisites)
 
@@ -33,7 +37,7 @@ cd your-repository-name`
 
 `pip install -r requirements.txt`
 
-3. 사전 학습된 모델 다운로드 (Download Pre-trained Models)
+## 3. 사전 학습된 모델 다운로드 (Download Pre-trained Models)
 
 본 프로젝트를 실행하기 위해서는 학습된 모델 파일이 필요합니다.
 
@@ -52,7 +56,7 @@ cd your-repository-name`
 │   └── ... (소스 코드)
 └── main.py`
 
-4. API 및 사용법 (API & Usage)
+## 4. API 및 사용법 (API & Usage)
 가. 수어 번역 실행 (Inference)
 
 프로젝트의 핵심 기능인 실시간 수어 번역을 실행하는 방법입니다. inference.py (또는 main.py) 파일을 실행하면 웹캠이 켜지고 번역을 시작합니다.
